@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://188cm.it.com/sitemap.xml

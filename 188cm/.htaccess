@@ -1,0 +1,6 @@
+RewriteEngine On
+RewriteRule ^index\.html$ / [R=301,L,NE]
+RewriteRule ^$ index.html [END]
+RewriteRule ^(tai-188cm|dang-ky|game-bai|tai-xiu|long-ho)\.html$ /$1/ [R=301,L,NE]
+RewriteRule ^(tai-188cm|dang-ky|game-bai|tai-xiu|long-ho)$ /$1/ [R=301,L,NE]
+RewriteRule ^(tai-188cm|dang-ky|game-bai|tai-xiu|long-ho)/$ /$1/index.html [END]

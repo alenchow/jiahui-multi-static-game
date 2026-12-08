@@ -1,0 +1,288 @@
+### index.html
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "VND88 hỗ trợ những nền tảng nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bạn có thể kiểm tra các nền tảng được hỗ trợ tại trang tải VND88. Chỉ nên sử dụng phương thức truy cập và phiên bản được công bố rõ ràng. Nếu chưa thấy nền tảng mình cần, hãy kiểm tra lại thông tin thay vì tải tệp từ nguồn chưa xác minh."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mới biết đến VND88 thì nên xem phần nào trước?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bạn nên bắt đầu từ phần giới thiệu, rồi chọn trang game bài, bắn cá hoặc nổ hũ tùy nhóm mình quan tâm. Khi nào cần tạo tài khoản hay cài ứng dụng, hãy sang trang đăng ký và trang tải."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tôi liên hệ ở đâu nếu cần xác nhận thông tin?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bạn có thể xem các kênh liên hệ tại trang liên hệ. Trước khi gửi thông tin cá nhân hoặc trả lời một yêu cầu hỗ trợ, hãy chắc rằng đó là kênh đã được công bố, và chỉ cung cấp những dữ liệu thật sự cần thiết."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Có nên tải file cài đặt từ nhóm chat hoặc tin nhắn không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không nên tải ngay từ nhóm chat hoặc tin nhắn, kể cả khi người gửi là người quen. Hãy kiểm tra lại trang tải VND88 để đối chiếu nguồn và thông tin tệp trước khi cài đặt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Thông tin trên trang có bảo đảm kết quả trò chơi không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không. Thông tin trên trang chỉ nhằm mục đích tham khảo, không bảo đảm kết quả trò chơi hoặc lợi ích tài chính. Trước khi tham gia, người dùng cần tìm hiểu quy định áp dụng tại nơi mình sinh sống và đáp ứng các yêu cầu về độ tuổi. Bạn có thể xem thêm tại phần miễn trừ trách nhiệm."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Thông tin VND88 được cập nhật khi nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Thời điểm cập nhật có thể được ghi trên từng trang nếu có thông tin xác nhận. Nếu phát hiện nội dung chưa chính xác hoặc không còn phù hợp, bạn có thể gửi phản hồi để được xem xét."
+      }
+    }
+  ]
+}
+
+### tai-vnd88.html
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Tải VND88 Có Miễn Phí Không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Chi phí tải ứng dụng và điều kiện sử dụng phụ thuộc vào thông tin VND88 công bố. Ngay cả khi tải ứng dụng miễn phí, một số dịch vụ hoặc tính năng vẫn có thể có điều kiện riêng. Hãy xem kỹ các điều kiện áp dụng trước khi sử dụng."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Có Thể Tải VND88 APK Trên Android Không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bạn chỉ nên tải VND88 APK nếu tệp được cung cấp qua kênh phân phối chính thức của VND88. Trước khi cài đặt, hãy đối chiếu thông tin tệp nếu có; không sử dụng bản APK từ website không xác định."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "VND88 Hỗ Trợ Android Và iOS Phiên Bản Nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yêu cầu hệ điều hành của VND88 phụ thuộc vào phiên bản ứng dụng và hình thức phân phối. Hãy kiểm tra thông tin tương thích được VND88 công bố trước khi cài đặt. Nếu thiết bị không đáp ứng yêu cầu, bạn nên cân nhắc cập nhật hệ điều hành hoặc sử dụng phương thức truy cập khác nếu được hỗ trợ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Có Nên Cài Đặt Khi Điện Thoại Hiển Thị Cảnh Báo Bảo Mật Không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không nên tiếp tục cài đặt khi chưa hiểu cảnh báo bảo mật. Hãy đọc nội dung thông báo và đối chiếu thông tin nhà phát hành với nguồn tải. Nếu không xác minh được ứng dụng, hãy dừng cài đặt thay vì bỏ qua cảnh báo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Có Thể Sử Dụng VND88 Mà Không Cài Ứng Dụng Không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nếu VND88 hỗ trợ phiên bản web, bạn có thể truy cập bằng trình duyệt mà không cần cài ứng dụng. Tuy nhiên, hãy kiểm tra đúng địa chỉ website và lưu ý rằng một số chức năng có thể khác so với phiên bản ứng dụng."
+      }
+    }
+  ]
+}
+
+### dang-ky.html
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Đăng ký VND88 có mất phí không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không. Việc tạo tài khoản VND88 hoàn toàn miễn phí. Nếu trong quá trình đăng ký bạn thấy yêu cầu thanh toán, hãy dừng lại và liên hệ hỗ trợ để kiểm tra trước khi làm tiếp."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Có thể đăng ký VND88 bằng điện thoại không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Có. Bạn có thể mở trang đăng ký bằng trình duyệt trên điện thoại và thực hiện các bước tương tự như trên máy tính. Nếu biểu mẫu hiển thị không đúng hoặc hoạt động không ổn định, hãy thử trình duyệt khác trước khi gửi lại thông tin."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Đăng ký xong có thể đăng nhập ngay không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Có. Khi hệ thống thông báo đăng ký thành công, bạn có thể đăng nhập ngay bằng tên đăng nhập và mật khẩu vừa tạo. Nếu chưa thấy thông báo rõ ràng, hãy thử đăng nhập trước khi gửi lại biểu mẫu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Có cần cung cấp số điện thoại hoặc email không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không. Theo quy trình đăng ký VND88, bạn chỉ cần tên đăng nhập, mật khẩu và hoàn thành bước xác minh không phải người máy. Bạn cũng không cần xác minh danh tính bằng CCCD trong bước đăng ký thông thường. Nếu một trang khác yêu cầu các thông tin này, hãy kiểm tra lại địa chỉ website trước khi cung cấp dữ liệu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Nên làm gì khi đăng ký không thành công?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hãy bắt đầu bằng việc đọc thông báo lỗi và sửa trường được yêu cầu. Nếu trang không phản hồi, bạn kiểm tra kết nối, thử trình duyệt khác và thử đăng nhập xem tài khoản đã được tạo chưa. Khi vẫn chưa xử lý được, bạn có thể liên hệ hỗ trợ qua Telegram, Facebook hoặc email; đội ngũ hỗ trợ hoạt động 24/7. Đừng gửi mật khẩu khi nhờ hỗ trợ."
+      }
+    }
+  ]
+}
+
+### game-bai.html
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Game bài VND88 gồm những trò chơi nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Danh mục có thể gồm các trò bài truyền thống như Tiến Lên, Phỏm, Xì Dách, Baccarat, cùng một số trò MD5 và trò có nhịp chơi nhanh. Tên trò và cách phân nhóm có thể thay đổi, vì vậy bạn nên kiểm tra trực tiếp danh mục trong ứng dụng để biết những lựa chọn hiện có."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Người mới nên chơi trò nào trước?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nếu đã quen với Tiến Lên ngoài đời, bạn có thể đọc lại luật của trò này để xem cách chơi trên ứng dụng có điểm nào khác. Nếu muốn tìm hiểu Baccarat, hãy chú ý cách tính điểm và xác định kết quả. Dù chọn trò nào, bạn cũng nên hiểu rõ luật và xác định giới hạn trước khi tham gia."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mỗi trò có luật riêng không, và xem luật ở đâu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Có. Mỗi trò có cách chia bài, tính điểm và xác định kết quả riêng, nên đừng áp luật của trò này cho trò khác. Bạn có thể đọc phần luật hoặc hướng dẫn ngay trong từng trò, và xem kỹ các trường hợp đặc biệt trước khi đặt tiền thật."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Có thể truy cập game bài VND88 bằng điện thoại không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bạn nên kiểm tra trang Tải VND88 để xem hướng dẫn cài đặt và các thiết bị được hỗ trợ. Khả năng truy cập có thể khác nhau tùy hệ điều hành và phiên bản ứng dụng, vì vậy hãy đối chiếu thông tin hiện có trước khi cài đặt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Cần làm gì nếu trò chơi không mở được?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nếu trò chơi không mở được, hãy kiểm tra kết nối và thông báo lỗi trên thiết bị trước khi thử lại. Không nên cài tệp từ nguồn không rõ ràng để khắc phục sự cố. Nếu lỗi vẫn tiếp diễn, hãy lưu lại thông tin cần thiết và liên hệ bộ phận hỗ trợ qua kênh chính thức."
+      }
+    }
+  ]
+}
+
+### no-hu.html
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Nổ Hũ VND88 là gì?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nổ Hũ VND88 là danh mục các trò chơi slot trên VND88. Mỗi game có thể có giao diện, tính năng và cách trả thưởng riêng, vì vậy cần xem hướng dẫn tương ứng để hiểu rõ cơ chế của sản phẩm."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "VUA SLOT có liên quan gì đến Nổ Hũ VND88?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "VUA SLOT là chương trình xếp hạng liên quan đến danh mục Nổ Hũ VND88. Điểm sự kiện được tính theo thể lệ riêng, không phải tiền thắng trong game; danh sách trò chơi áp dụng và điều kiện nhận thưởng cũng phụ thuộc vào quy định của chương trình."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Làm thế nào để tính điểm VUA SLOT?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Theo bảng điểm VUA SLOT, các cấp phòng 100, 500, 1.000 và 5.000 lần lượt tương ứng với 100, 500, 1.000 và 5.000 điểm cho mỗi lần Nổ Hũ đủ điều kiện. Lượt chơi được ghi nhận khi đáp ứng các điều kiện của chương trình."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Giải thưởng tháng 20.000.000 VND có điều kiện không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Có. Mức thưởng cao nhất của chương trình là 20.000.000 VND, nhưng khoản thưởng thực nhận phụ thuộc vào thứ hạng, bảng thưởng và điều kiện nhận giải. Đây không phải khoản tiền được bảo đảm cho mọi người tham gia."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Có thể dự đoán kết quả từ lịch sử quay không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lịch sử quay cho biết những kết quả đã xảy ra, nhưng không đủ để khẳng định kết quả của lượt tiếp theo. Với trò chơi sử dụng cơ chế ngẫu nhiên, dữ liệu quá khứ không tự nó bảo đảm khả năng dự đoán chính xác."
+      }
+    }
+  ]
+}
+
+### ban-ca.html
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Bắn Cá VND88 có những nhà cung cấp nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Danh mục Bắn Cá VND88 có thể có các trò từ JILI, JDB, CQ9 và những nhà cung cấp khác. Hãy xem thông tin của từng game để xác nhận nhà cung cấp cụ thể."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mọi trò bắn cá đều có Lock-on, Freeze và Laser không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không. Lock-on, Freeze và Laser không nhất thiết xuất hiện trong cùng một game. Cách kích hoạt và tác dụng của từng tính năng phụ thuộc vào thiết kế của trò đó."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bắn cá có chế độ chơi thử không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tùy game. Nếu được hỗ trợ, chế độ chơi thử giúp bạn làm quen với giao diện và thao tác cơ bản. Kết quả thử không nhất thiết phản ánh kết quả trong chế độ thông thường."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vì sao điểm số giữa các trò có thể khác nhau?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mỗi game có thể quy định giá trị mục tiêu, hệ số và cách tính điểm riêng. Hãy dựa vào hướng dẫn của trò đang chơi, thay vì áp dụng cách tính từ game khác."
+      }
+    }
+  ]
+}
+

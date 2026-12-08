@@ -1,0 +1,11 @@
+# Keep all article URLs extensionless and without a trailing slash.
+/tai-vnd88.html /tai-vnd88 301
+/tai-vnd88/ /tai-vnd88 301
+/dang-ky.html /dang-ky 301
+/dang-ky/ /dang-ky 301
+/game-bai.html /game-bai 301
+/game-bai/ /game-bai 301
+/no-hu.html /no-hu 301
+/no-hu/ /no-hu 301
+/ban-ca.html /ban-ca 301
+/ban-ca/ /ban-ca 301
